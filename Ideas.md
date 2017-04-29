@@ -3,3 +3,11 @@
 
 http://imperceptiblethoughts.com/shadow/#default_java_groovy_tasks
 http://sparkjava.com/tutorials/reducing-java-boilerplate
+
+`jar {
+    manifest {
+        attributes (
+                'Main-Class': 'io.github.venis.hl7receiver.app.MainKt'
+        )
+    }
+}`
