@@ -16,3 +16,16 @@ http://nvie.com/posts/a-successful-git-branching-model/ (adopted for monorepo)
 `git checkout -b hl7-model/release-0.0.1 hl7-model/develop`
 
 Change version in module from the "0.0.1.BUILD-SNAPSHOT" to the "0.0.1.RELEASE"
+
+## Finish release
+`git checkout master`
+`git merge --no-ff hl7-model/release-0.0.1`
+`git tag -a hl7-model/0.0.1.RELEASE`
+
+`cd hl7-model`
+`gradle bintrayUpload`
+
+`git checkout hl7-model/develop`
+`git merge --no-ff hl7-model/release-0.0.1`
+`git branch -d hl7-model/release-0.0.1`
+`git merge --no-ff master`
