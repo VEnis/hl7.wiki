@@ -26,7 +26,8 @@ Change version in module from the "0.0.1.BUILD-SNAPSHOT" to the "0.0.1.RELEASE"
     
 
     cd hl7-model
-    gradle bintrayUpload
+    gradle clean bintrayUpload
+    gradle clean sonarqube
 
     git checkout hl7-model/develop
     git merge --no-ff hl7-model/release-0.0.1
