@@ -15,4 +15,4 @@ http://nvie.com/posts/a-successful-git-branching-model/ (adopted for monorepo)
 ## Start new release
 `git checkout -b hl7-model/release-0.0.1 hl7-model/develop`
 
-Change version in module from the "0.0.1.BUILD-SNAPSHOT" to the "0.0.1"
+Change version in module from the "0.0.1.BUILD-SNAPSHOT" to the "0.0.1.RELEASE"
