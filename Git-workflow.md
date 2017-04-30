@@ -11,3 +11,7 @@ http://nvie.com/posts/a-successful-git-branching-model/ (adopted for monorepo)
     git merge --no-ff initial-model-finished
     git branch -d initial-model-finished
     git push origin hl7-model/develop
+
+## Start new release
+`git checkout -b hl7-model/release-0.0.1 hl7-model/develop`
+Change version in module from the "0.0.1.BUILD-SNAPSHOT" to the "0.0.1"
