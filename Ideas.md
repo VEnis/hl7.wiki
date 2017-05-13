@@ -11,3 +11,8 @@ http://sparkjava.com/tutorials/reducing-java-boilerplate
         )
     }
 }`
+
+https://github.com/google/FreeBuilder
+http://jdeferred.org
+https://github.com/bennidi/mbassador
+http://www.cfg4j.org
